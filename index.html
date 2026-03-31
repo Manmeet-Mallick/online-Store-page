@@ -1,0 +1,294 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YourStore</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+<body>
+
+
+<!-- Navbar -->
+<header class="navbar">
+
+<div class="logo">🛍️ YourStore</div>
+
+<nav>
+<a class="active">Home</a>
+<a>Shop</a>
+<a>About</a>
+<a>Contact</a>
+</nav>
+
+<div class="nav-right">
+
+<input type="text" id="search" placeholder="Search...">
+
+<div class="icons">
+
+<div class="icon-box" onclick="openWishlist()">
+❤️
+<span id="wishlistCount">0</span>
+</div>
+
+<div class="icon-box" onclick="openCart()">
+🛒
+<span id="cartCount">0</span>
+</div>
+
+</div>
+
+<button class="signin">Sign In</button>
+
+</div>
+
+</header>
+
+
+<!-- Banner -->
+<section class="banner">
+
+<div class="banner-text">
+<h1>Discover the <br> Latest Deals!</h1>
+<p>Best products at amazing prices</p>
+<button class="shop-btn">Shop Now</button>
+</div>
+<span class="float-icon">🛍</span>
+<span class="float-icon">⭐</span>
+<span class="float-icon">💎</span>
+
+</section>
+
+
+<!-- Layout -->
+<div class="container">
+
+
+
+<aside class="sidebar">
+
+<h3>Filter By</h3>
+
+<!-- CATEGORY -->
+
+<div class="filter-box">
+
+<h4>Category</h4>
+
+<label><input type="checkbox" value="all" class="cat" checked> All</label>
+<label><input type="checkbox" value="electronics" class="cat"> Electronics</label>
+<label><input type="checkbox" value="jewelery" class="cat"> Jewelry</label>
+<label><input type="checkbox" value="men's clothing" class="cat"> Men</label>
+<label><input type="checkbox" value="women's clothing" class="cat"> Women</label>
+
+</div>
+
+
+<!-- PRICE SLIDER -->
+
+<div class="filter-box">
+
+<h4>Price</h4>
+
+<input type="range" id="priceRange" min="0" max="1000" value="500">
+
+<p id="priceValue">$0 - $500</p>
+
+</div>
+
+
+<!-- RATING SLIDER -->
+
+<div class="filter-box">
+
+<h4>Rating</h4>
+
+<input type="range" id="ratingRange" min="1" max="5" value="1">
+
+<p id="ratingValue">1 ★ & up</p>
+
+</div>
+
+
+<!-- DISCOUNT SLIDER -->
+
+<div class="filter-box">
+
+<h4>Discount</h4>
+
+<input type="range" id="discountRange" min="0" max="80" value="0">
+
+<p id="discountValue">0% +</p>
+
+</div>
+
+
+<!-- SORT -->
+
+<div class="filter-box">
+
+<h4>Sort By</h4>
+
+<label><input type="radio" name="sort" value="low"> Price Low → High</label>
+<label><input type="radio" name="sort" value="high"> Price High → Low</label>
+<label><input type="radio" name="sort" value="rating"> Rating</label>
+
+</div>
+
+</aside>
+
+
+
+
+<!-- Products -->
+<div class="products" id="products"></div>
+
+</div>
+<section class="why-shop">
+
+<h2>Why Shop With <span>Us?</span></h2>
+
+<p class="subtitle">
+We deliver quality products with secure payments, fast shipping, and
+dedicated customer support.
+</p>
+
+<div class="why-container">
+
+<div class="why-card">
+<div class="icon">🚚</div>
+<h3>Fast Delivery</h3>
+<p>Get your order in record time</p>
+</div>
+
+<div class="why-card">
+<div class="icon">🔒</div>
+<h3>Secure Payment</h3>
+<p>100% protected payments</p>
+</div>
+
+<div class="why-card">
+<div class="icon">🔄</div>
+<h3>Easy Returns</h3>
+<p>7-days return policy</p>
+</div>
+
+<div class="why-card">
+<div class="icon">⏰</div>
+<h3>24/7 Support</h3>
+<p>Dedicated customer service</p>
+</div>
+
+</div>
+
+</section>
+<footer class="footer">
+
+<div class="footer-container">
+
+<!-- Column 1 -->
+<div class="footer-col">
+<h2 class="footer-logo">🛍️ YourStore</h2>
+
+<p>Email: <a href="#">yourstrore@gmail.com</a></p>
+<p>Phone: <a href="#">+91 9087543687</a></p>
+</div>
+
+
+<!-- Column 2 -->
+<div class="footer-col">
+<h3>Customer Service</h3>
+<ul>
+<li>Contact Us</li>
+<li>Shipping & Returns</li>
+<li>FAQs</li>
+<li>Order Tracking</li>
+<li>Support Center</li>
+</ul>
+</div>
+
+
+<!-- Column 3 -->
+<div class="footer-col">
+<h3>Legal</h3>
+<ul>
+<li>Terms & Conditions</li>
+<li>Privacy Policy</li>
+<li>Refund Policy</li>
+<li>Shipping Policy</li>
+</ul>
+</div>
+
+
+<!-- Column 4 -->
+<div class="footer-col">
+<h3>Follow Us</h3>
+<p>Stay connected on social media</p>
+
+<div class="social-icons">
+<a href="#"><i class="fab fa-facebook-f"></i></a>
+<a href="#"><i class="fab fa-instagram"></i></a>
+<a href="#"><i class="fab fa-twitter"></i></a>
+<a href="#"><i class="fab fa-linkedin-in"></i></a>
+</div>
+</div>
+
+
+<!-- Column 5 -->
+<div class="footer-col">
+<h3>Stay Updated</h3>
+<p>Get special offers and new product alerts.</p>
+
+<div class="subscribe">
+<input type="email" placeholder="Your email">
+<button>Subscribe</button>
+</div>
+</div>
+
+</div>
+
+<div class="footer-bottom">
+© 2026 <span>🛍️ YourStore</span>. All rights reserved.
+</div>
+
+</footer>
+
+
+
+<!-- Wishlist Drawer -->
+<div id="wishlistDrawer" class="drawer">
+
+<div class="drawer-header">
+<h3>❤️ Wishlist</h3>
+<button onclick="closeWishlist()">✖</button>
+</div>
+
+<div id="wishlistItems"></div>
+
+</div>
+
+
+
+<!-- Cart Drawer -->
+<div id="cartDrawer" class="drawer">
+
+<div class="drawer-header">
+<h3>🛒 Cart</h3>
+<button onclick="closeCart()">✖</button>
+</div>
+
+<div id="cartItems"></div>
+
+</div>
+
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
+
